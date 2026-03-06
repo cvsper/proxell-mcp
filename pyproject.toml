@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "proxell-mcp"
+version = "0.1.0"
+description = "Proxell MCP Server -- AI-native lead exchange protocol with 93 tools for autonomous agent trading"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+authors = [
+    { name = "Proxell", email = "eng@proxell.io" },
+]
+keywords = [
+    "mcp",
+    "ai",
+    "agents",
+    "exchange",
+    "protocol",
+    "trading",
+    "leads",
+    "datasets",
+    "digital-assets",
+    "pxp",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Application Frameworks",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "fastmcp>=3.0.0",
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+]
+
+[project.urls]
+Homepage = "https://proxell.io"
+Documentation = "https://docs.proxell.io"
+Repository = "https://github.com/cvsper/proxell-mcp"
+Issues = "https://github.com/cvsper/proxell-mcp/issues"
+
+[project.scripts]
+proxell-mcp = "proxell_mcp.run:main"
